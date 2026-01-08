@@ -1,0 +1,5 @@
+{
+  "name": "UrbanPulse AI",
+  "description": "An AI-powered urban planning tool that analyzes street-level imagery to assess green cover, thermal risks, and infrastructure gaps, suggesting smart EEE interventions.",
+  "requestFramePermissions": []
+}
